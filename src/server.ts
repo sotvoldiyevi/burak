@@ -1,9 +1,33 @@
-console.log("EXUCUTED");
+import dotenv from 'dotenv'
+dotenv.config();
 
-import moment from "moment"
+console.log("PORT:", process.env.PORT);
 
-const currentTime = moment().format("YYYY MM DD");
-console.log(currentTime);
+console.log("MONGO_URL:", process.env.MONGO_URL);
 
-const person: string = "Martin";
-const count: number = 100;
+
+
+// import moment from 'moment'; |  const moment = require('moment');
+
+
+
+
+
+
+
+
+
+
+// Architectural pattern: MVC, Dependency Injection, MVP
+
+// Design pattern: Middleware, Decotar
+
+// console.log("EXUCUTED");
+
+// import moment from "moment"
+
+// const currentTime = moment().format("YYYY MM DD");
+// console.log(currentTime);
+
+// const person: string = "Martin";
+// const count: number = 100;
