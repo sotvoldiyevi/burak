@@ -1,4 +1,34 @@
 // console.log("Hello World");
+// TASK N
+
+// Stringni palindrom ekanligini aniqlab true yoki false qaytarsin.
+
+// Masalan: palindromCheck("dad") return true
+// function palindromCheck(str: string): boolean {
+// 	const a: string = str.slice(0, str.length)
+// 	const b: string = a.split('').reverse().join('')
+
+// 	// console.log(a, b);
+
+// 	if (a === b) {
+// 		return true
+// 	} else {
+// 		return false
+// 	}
+// }
+
+// console.log(palindromCheck('dad')) // true
+// console.log(palindromCheck('son')) // false
+
+// function palindromCheck(str: string): boolean {
+//   const reversedStr: string = str.split("").reverse().join("");
+//   return str === reversedStr;
+// }
+
+// console.log(palindromCheck("dad")); // true
+// console.log(palindromCheck("son")); // false
+
+
 // TASK M
 
 // Array ichidagi har bir raqam uchun raqamning o'zi va 
