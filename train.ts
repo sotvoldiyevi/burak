@@ -1,4 +1,14 @@
 // console.log("Hello World");
+/** Project standards:
+   - loging standards
+	 - Naming standards 
+	 function, method, variable => CAMEL cass.  // goHome
+	 Class => PASCAL                           // MemberService
+	 Folder => KEBAB                          //
+	 Css => SNAKE                            // button_style
+	 - Error handling
+ */
+
 // TASK N
 
 // Stringni palindrom ekanligini aniqlab true yoki false qaytarsin.
@@ -35,23 +45,23 @@
 // uning kvadratidan tashkil topgan object hosil qilib qaytarsin.
 
 // Masalan: getSquareNumbers([1, 2, 3]) return [{number: 1, square: 1}, ...]
-interface SquareNumber {
-	number: number;
-	square: number;
-}
+// interface SquareNumber {
+// 	number: number;
+// 	square: number;
+// }
 
-function getSquareNumbers(arr: number[]): SquareNumber[] {
-	let result: SquareNumber[] = [];
+// function getSquareNumbers(arr: number[]): SquareNumber[] {
+// 	let result: SquareNumber[] = [];
 
-	for (let item of arr) {
-		console.log(`number:${item}, square: ${item * item}`);
-		result.push({ number: item, square: item * item });
-	}
+// 	for (let item of arr) {
+// 		console.log(`number:${item}, square: ${item * item}`);
+// 		result.push({ number: item, square: item * item });
+// 	}
 
-	return result;
-}
+// 	return result;
+// }
 
-console.log(getSquareNumbers([1, 2, 3, 4]));
+// console.log(getSquareNumbers([1, 2, 3, 4]));
 
 
 // TASK L
@@ -73,4 +83,4 @@ console.log(getSquareNumbers([1, 2, 3, 4]));
 // }
 
 // const result: string = reverseSentence("we like coding!");
-// console.log(result); 
+// console.log(result); x
