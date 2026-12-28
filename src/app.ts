@@ -3,7 +3,7 @@ import morgan from "morgan"
 import path from "path"
 import { MORGAN_FORMAT } from "./libs/config"
 import router from "./router"; // routerni chaqirib olamiz 
-import routerAdmin from './routerAdmin'
+import routerAdmin from './router-admin'
 
  /** 1-ENTRANCE */
 const app = express();
