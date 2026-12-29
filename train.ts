@@ -1,4 +1,23 @@
 // console.log("Hello World");
+
+// TASK O
+
+// Array ichidagi har xil qiymatlardan faqat sonlar yig'indisini hisoblab qaytarsin.
+// Masalan: calculateSumOfNumbers([10, "10", {son: 10}, true, 35]) return 45
+
+// function calculateSumOfNumbers(input: any[]): number {
+// 	let res = 0
+// 	for (let i = 0; i < input.length; i++) {
+// 		if (typeof input[i] === 'number') {
+// 			res += input[i]
+// 		}
+// 	}
+// 	return res
+// }
+
+// console.log(calculateSumOfNumbers([10, '10', { son: 10 }, true, 35]))
+
+
 /** Project standards:
    - loging standards
 	 - Naming standards 
