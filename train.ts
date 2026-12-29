@@ -8,6 +8,12 @@
 	 Css => SNAKE                            // button_style
 	 - Error handling
  */
+/** 
+   Traditinal Api 
+	 Rest Api
+	 GraphQL Api
+	 .....
+ */
 
 // TASK N
 
