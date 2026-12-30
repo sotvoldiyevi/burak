@@ -1,4 +1,18 @@
 // console.log("Hello World");
+// TASK P
+
+// Objectni nested array sifatida convert qilib qaytarsin.
+// Masalan: objectToArray({a: 10, b: 20}) return [["a", 10], ["b", 20]]
+
+// function objectToArray(obj: any) {
+// 	let result: any[] = []
+// 	for (let key in obj) {
+// 		result.push([key, obj[key]])
+// 	}
+// 	return result
+// }
+// console.log(objectToArray({ a: 10, b: 20 }))
+
 
 // TASK O
 
