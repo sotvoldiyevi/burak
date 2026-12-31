@@ -5,6 +5,7 @@ import { MemberStatus, MemberType } from '../libs/enums/member.enum'
 // 1 Schema first & 2 Code first
 
 const memberSchema = new Schema ({
+	// 11) Mongoose create() paytida quyidagi field turlari va cheklovlarini qo‘llaydi.
 	memberType: {
 		type: String,
 		enum: MemberType,

@@ -55,11 +55,19 @@ restaurantController.processSignup = async  (req: Request, res: Response) => {
 		console.log('processSignup')
 		console.log("body:", req.body);
 
+		// 6) Router yuborgan so‘rov ma’lumotlari req.body dan olinadi va MemberInput turi bilan belgilanadi.
+		//step: 1
 		const newMember: MemberInput = req.body;
+		// 7) Bu endpoint orqali yaratilayotgan a’zoning turi RESTAURANT qilib belgilanadi.
+		//step: 2
 		newMember.memberType = MemberType.RESTAURANT;
 
 		const memberService = new MemberService();
+		// 8) Controller ma’lumotni service ga beradi va natijani kutadi.
+		//step: 3
 		const result = await memberService.processSignup(newMember);
+		// 13) Service qaytargan natija HTTP javobi sifatida yuboriladi.
+		//step: 8
 		res.send(result);
 	} catch (err) {
 		console.log("Error, processSignup:", err);

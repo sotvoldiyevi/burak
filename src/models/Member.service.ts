@@ -12,20 +12,29 @@ class MemberService {
 	}
 
 	public async processSignup(input: MemberInput): Promise<Member> {
+		// 9) Avval MongoDB dan restoran turi bilan a’zo bor-yo‘qligi tekshiriladi.
+		//step: 4
 		const exist = await this.memberModel.findOne({memberType: MemberType.RESTAURANT})
 		.exec();
 		
 		console.log("exist:", exist);
 		if(exist) throw new Errors(HttpCode.BAD_REQUEST, Message.CREATE_FAILED);
 
+		// 10) Parol ochiq matn holida saqlanmasligi uchun salt yaratiladi va parol hash qilinadi.
+		//step: 5
 		// console.log("before:", input.memberPassword);
 		const salt = await bcrypt.genSalt();
 		input.memberPassword = await bcrypt.hash(input.memberPassword, salt)
 		// console.log("after:", input.memberPassword);
 
 		try {
+			// 11) Model input ni schema qoidalari bilan tekshiradi va MongoDB ga yangi hujjat yaratadi.
+			//step: 6
 			const result = await this.memberModel.create(input);
+			// Javobga qaytadigan hujjatdan parol hashini olib tashlaydi; bazadagi hash o‘zgarishsiz qoladi.
 			result.memberPassword = "";
+			// 12) Service yaratilgan hujjatni controller ga qaytaradi.
+			//step: 7
 			return result;
 		} catch (err) {
 			throw new Errors(HttpCode.BAD_REQUEST, Message.CREATE_FAILED)

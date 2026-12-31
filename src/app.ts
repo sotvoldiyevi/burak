@@ -9,6 +9,7 @@ import routerAdmin from './router-admin'
 const app = express();
 console.log("__dirname:", __dirname);
 app.use(express.static(path.join(__dirname, "public")));
+// 3) JSON yoki form yuborilgan so‘rov tanasini o‘qib, req.body ga joylaydi.
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
 app.use(morgan( MORGAN_FORMAT));
@@ -21,6 +22,7 @@ app.set("view engine", "ejs");
 
 /** 4-ROUTERS */
 // SSR: EJS
+// 4) /admin bilan boshlangan so‘rovlarni routerAdmin ga uzatadi.
 app.use("/admin", routerAdmin);
 app.use("/", router); // SPA: REACT
 

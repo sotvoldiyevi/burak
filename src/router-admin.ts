@@ -4,6 +4,7 @@ const routerAdmin = express.Router(); // hamda 1 Variable hosil qilamiz
 
 /** Restaurant */
 routerAdmin.get("/", restaurantController.goHome); 
+// 5) POST /admin/signup so‘rovi shu route orqali processSignup controlleriga boradi.
 routerAdmin
 .get("/login", restaurantController.getLogin)
 .post("/login", restaurantController.processLogin);
