@@ -1,5 +1,18 @@
 // console.log("Hello World");
 
+// TASK Q
+
+// Objectda berilgan string propertysi borligini tekshirsin.
+
+// Masalan: hasProperty({name: "BMW"}, "name") return true
+
+// function hasProperty(obj: any, prop: string): boolean {
+// 	return prop in obj
+// }
+
+// console.log(hasProperty({ name: 'BMW', model: 'M4' }, 'model')) // true
+// console.log(hasProperty({ name: 'BMW' }, 'age')) // false
+
 
 /** Project standards:
    - loging standards
