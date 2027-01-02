@@ -1,4 +1,27 @@
 // console.log("Hello World");
+
+
+/** Project standards:
+   - loging standards
+	 - Naming standards 
+	 function, method, variable => CAMEL cass.  // goHome
+	 Class => PASCAL                           // MemberService
+	 Folder => KEBAB                          //
+	 Css => SNAKE                            // button_style
+	 - Error handling
+ */
+/** 
+   Traditinal Api 
+	 Rest Api
+	 GraphQL Api
+	 .....
+ */
+
+/** 
+ * Traditional FD   => BSSR (Admin) => EJS
+ * Modern FD        => SPA (User's application) => REACT
+*/
+
 // TASK P
 
 // Objectni nested array sifatida convert qilib qaytarsin.
@@ -30,23 +53,6 @@
 // }
 
 // console.log(calculateSumOfNumbers([10, '10', { son: 10 }, true, 35]))
-
-
-/** Project standards:
-   - loging standards
-	 - Naming standards 
-	 function, method, variable => CAMEL cass.  // goHome
-	 Class => PASCAL                           // MemberService
-	 Folder => KEBAB                          //
-	 Css => SNAKE                            // button_style
-	 - Error handling
- */
-/** 
-   Traditinal Api 
-	 Rest Api
-	 GraphQL Api
-	 .....
- */
 
 // TASK N
 

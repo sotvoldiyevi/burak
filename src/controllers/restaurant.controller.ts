@@ -4,6 +4,10 @@ import { T } from "../libs/types/common"
 import { LoginInput, MemberInput } from '../libs/types/member'
 import MemberService from '../models/Member.service'
 
+const memberService = new MemberService();
+// 8) Controller ma’lumotni service ga beradi va natijani kutadi.
+//step: 3
+
 const restaurantController: T = {};
 restaurantController.goHome = (req: Request, res: Response) => {
 	try {
@@ -11,6 +15,15 @@ restaurantController.goHome = (req: Request, res: Response) => {
 		res.send("Home page") // end, render, send, json, redirect.
 	} catch (err) {
 		console.log("Error, goHome:", err);
+	}
+};
+
+restaurantController.getSignup = (req: Request, res: Response) => {
+	try {
+		console.log('getSignup')
+		res.send("Signup page")
+	} catch (err) {
+		console.log("Error, getSignup:", err);
 	}
 };
 
@@ -24,31 +37,6 @@ restaurantController.getLogin = (req: Request, res: Response) => {
 };	
 
 
-restaurantController.getSignup = (req: Request, res: Response) => {
-	try {
-		console.log('getSignup')
-		res.send("Signup page")
-	} catch (err) {
-		console.log("Error, getSignup:", err);
-	}
-};
-
-restaurantController.processLogin = async (req: Request, res: Response) => {
-	try {
-		console.log('processLogin');
-		console.log("body:", req.body);
-		const input: LoginInput = req.body;
-
-		const memberService = new MemberService();
-		const result = await memberService.processLogin(input);
-
-
-		res.send("result")
-	} catch (err) {
-		console.log("Error, processLogin:", err);
-		res.send(err);
-	}
-};
 
 restaurantController.processSignup = async  (req: Request, res: Response) => {
 	try {
@@ -61,10 +49,6 @@ restaurantController.processSignup = async  (req: Request, res: Response) => {
 		// 7) Bu endpoint orqali yaratilayotgan a’zoning turi RESTAURANT qilib belgilanadi.
 		//step: 2
 		newMember.memberType = MemberType.RESTAURANT;
-
-		const memberService = new MemberService();
-		// 8) Controller ma’lumotni service ga beradi va natijani kutadi.
-		//step: 3
 		const result = await memberService.processSignup(newMember);
 		// 13) Service qaytargan natija HTTP javobi sifatida yuboriladi.
 		//step: 8
@@ -74,5 +58,21 @@ restaurantController.processSignup = async  (req: Request, res: Response) => {
 		res.send(err);
 	}
 };
+
+restaurantController.processLogin = async (req: Request, res: Response) => {
+	try {
+		console.log('processLogin');
+
+		const input: LoginInput = req.body;
+		const result = await memberService.processLogin(input);
+
+		res.send("result")
+	} catch (err) {
+		console.log("Error, processLogin:", err);
+		res.send(err);
+	}
+};
+
+
 
 export default restaurantController;

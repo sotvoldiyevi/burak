@@ -23,7 +23,7 @@ app.set("view engine", "ejs");
 /** 4-ROUTERS */
 // SSR: EJS
 // 4) /admin bilan boshlangan so‘rovlarni routerAdmin ga uzatadi.
-app.use("/admin", routerAdmin);
+app.use("/admin", routerAdmin); // SSR: EJS
 app.use("/", router); // SPA: REACT
 
 export default app;
