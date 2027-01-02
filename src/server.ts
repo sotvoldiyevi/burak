@@ -11,7 +11,8 @@ mongoose.connect(process.env.MONGO_URL as string, {})
 	const PORT = process.env.PORT ?? 3003;
 	// 2) MongoDB ulanishi muvaffaqiyatli bo‘lgach, Express server PORT da tinglay boshlaydi.
 	app.listen(PORT, function() {
-		console.log(`The server is running successfully on port: ${PORT}`);
+		console.info(`The server is running successfully on port: ${PORT}`);
+		console.info(`Admin project on http://localhost:${PORT}/admin \n`);
 	})
 })
 .catch((err) => console.log("ERROR on connection MongoDB", err));
